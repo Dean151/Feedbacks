@@ -57,3 +57,18 @@ sudo and without asking the user to turn off AirDrop and Continuity features. Fo
 No public way to avoid the stalls. Users have to find `ifconfig awdl0 down` on forums, run it
 again whenever macOS turns AWDL back on, and in the meantime lose AirDrop and Universal
 Control.
+
+## Follow-up (15 Dec 2026)
+
+Same Mac (MacBookPro18,3, macOS 27.2.1), same Wi-Fi network, console and app; AWDL up in every run (awdl0 UP, RUNNING) and Game Mode on. Only AirDrop's "Allow me to be discovered by" setting changed between runs. Seconds of stream with a gap of 90 ms or more between two video frames:
+
+- Everyone: 33 of 34 seconds, ~104 ms on average.
+- Contacts Only: 2 of 138 seconds (94 and 123 ms, both in the stream's first 5 seconds). Longest gap per second 39 ms on average, frame jitter 7 ms.
+- No One: 10 of 268 seconds, all within one 80-second window; none in the other 188. Longest gap per second 43 ms on average.
+- Everyone again, right after: 19 of 19 seconds, 109 ms on average, frame jitter 14 ms.
+
+The stall comes back as soon as AirDrop is set to Everyone, and goes away with Contacts Only or No One, without touching awdl0.
+
+During the stream, airportd logs APPLE80211_M_REALTIME_SESSION_NOTIFICATION about every 5 seconds: the system recognizes a real-time flow on en0, yet AirDrop discovery for Everyone still takes the radio off channel about 100 ms every second.
+
+Narrowed request: while a real-time Wi-Fi session is active (or Game Mode is on), AirDrop's Everyone discovery should yield the radio, as discovery for Contacts Only apparently already does. Until then, the only fix an app can suggest is to switch AirDrop to Contacts Only.

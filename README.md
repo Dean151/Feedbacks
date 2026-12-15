@@ -11,3 +11,5 @@ This repository is to keep track of the Feedbacks I'm sending Apple with sample 
 | [FB13309090](FB13309090) | Vision OS 1 seed 4 | Open | HierarchicalShapeStyle.quinary will crash on visionOS |
 | [FB16394937](FB16394937) | iOS 18+ | Open | CoreTransferable ProxyRepresentation should allow asynchronous exporter |
 | [FB16395368](FB16395368) | N/A | Open | Allow third party apps to "donate events" that would then trigger a Shortcut, or pre-programmed behavior |
+| [FB25992240](FB25992240) | iOS 14.5+ | Open | GCDualSenseAdaptiveTrigger should allow setting the trigger effect from raw parameters, for streamed and ported games |
+| [FB25992254](FB25992254) | iOS 14+ | Open | Let apps play audio-based haptics on a DualSense (as a waveform), over Bluetooth too |

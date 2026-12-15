@@ -13,3 +13,4 @@ This repository is to keep track of the Feedbacks I'm sending Apple with sample 
 | [FB16395368](FB16395368) | N/A | Open | Allow third party apps to "donate events" that would then trigger a Shortcut, or pre-programmed behavior |
 | [FB25992240](FB25992240) | iOS 14.5+ | Open | GCDualSenseAdaptiveTrigger should allow setting the trigger effect from raw parameters, for streamed and ported games |
 | [FB25992254](FB25992254) | iOS 14+ | Open | Let apps play audio-based haptics on a DualSense (as a waveform), over Bluetooth too |
+| [FB25992538](FB25992538) | macOS 27 | Open | AWDL stalls Wi-Fi about 100 ms every second, stuttering game streaming: let a streaming app (or Game Mode) pause it |
